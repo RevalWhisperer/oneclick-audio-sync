@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="Intro" src="https://github.com/user-attachments/assets/0609c726-4c7e-4a3e-98a0-9b3ebcd18b9f" />
 # OneClick Audio Sync
 
 **Play through your laptop speakers and Bluetooth speakers together. Get back to your setup when the sound drifts or a speaker reconnects.**
