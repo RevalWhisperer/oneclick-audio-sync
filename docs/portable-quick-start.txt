@@ -1,0 +1,23 @@
+ONECLICK AUDIO SYNC v121 | WINDOWS X64 PORTABLE PREVIEW
+
+Extract the whole ZIP. Keep OneClickAudioSync.exe next to its _internal
+folder. No Python, pip, or Setup.cmd is needed for this portable build.
+
+Open OneClickAudioSync.exe for the dashboard, or Try Demo.cmd to try
+simulated devices. For a real reconnect, choose a trusted copy of the
+separately distributed BluetoothDevicePairing.exe in the dashboard:
+https://github.com/PolarGoose/BluetoothDevicePairing/releases
+
+Select and save a paired device once. Later, Reconnect saved device.cmd
+can start the saved workflow when the dashboard is closed.
+
+The optional delay tool still needs a stereo virtual audio cable and
+per-app routing. Open delay calibration.cmd launches its editor; Apply
+saved delay.cmd restores its saved profile. Neither needs Python.
+
+Source preview: Windows hardware compatibility is not established. A
+Bluetooth link check does not verify audio playback or timing.
+
+By RevalWhisperer. With Voicemeeter already open, use Restart Audio Engine
+or Reconnect + Restart Engine. Save setup, then Add desktop shortcut to
+create a shortcut for the combined action. Close the dashboard before using it.

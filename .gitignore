@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.exe
+profile.json
+profile.tmp
+dashboard.json
+dist/
+build/
+*.spec
+.build-venv/
